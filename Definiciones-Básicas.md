@@ -1,0 +1,2 @@
++ **Punto Débil**: Un componente es un punto débil si es destruible, sostiene la mayor cantidad de componentes y no hay otro componente con una orientación igual o similar cerca de este que sostenga a los mismos componentes.      
++ **Casa**: Construcción hecha de cualquier elemento que contiene dos elementos verticales sosteniendo a uno horizontal (┬┬).       
